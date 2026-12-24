@@ -1,0 +1,13 @@
+numpy
+requests
+pandas
+scikit-learn
+sodapy
+openmeteo_requests
+lightgbm
+requests_cache
+retry_requests 
+seaborn
+matplotlib
+python-dotenv
+

@@ -1,0 +1,10 @@
+.env
+austin_crime.csv
+raw_austin_crime.csv
+original_data/
+Notes.ipynb
+test.py
+.DS_Store
+__pycache__/
+git_commands.txt
+sklearn-env/
