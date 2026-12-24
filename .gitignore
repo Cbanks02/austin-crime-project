@@ -8,3 +8,4 @@ test.py
 __pycache__/
 git_commands.txt
 sklearn-env/
+.cache.sqlite
